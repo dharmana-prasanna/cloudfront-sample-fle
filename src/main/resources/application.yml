@@ -1,0 +1,14 @@
+server:
+  port: 8080
+
+fle:
+  provider-name: PaymentProvider
+  key-name: PaymentPublicKey
+  key-source: file
+  private-key-path: keys/private_key_pkcs8.pem
+  ssm-parameter-name: /cloudfront/fle/payment/private-key
+  local-simulator: true
+
+logging:
+  pattern:
+    console: "%d{HH:mm:ss} %-5level [%logger{36}] %msg%n"

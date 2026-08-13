@@ -1,0 +1,3 @@
+fle:
+  local-simulator: false
+  key-source: ssm
